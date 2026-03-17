@@ -1,0 +1,14 @@
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.vdi
+*.rpt
+*.vds
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
